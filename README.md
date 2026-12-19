@@ -1,6 +1,12 @@
 # Consciousness Mirror
 
-Consciousness Mirror is a full-stack reflection application that guides users through structured, non-judgmental conversations using Claude. It supports themed reflection flows, session history, mood tracking, insight summaries, and Markdown journal export.
+This repository includes Robert K. Kyambi's portfolio website and the Consciousness Mirror reflection app.
+
+## Portfolio and hosting
+
+The portfolio is the GitHub Pages homepage. GitHub Actions builds and deploys `frontend/` on every push to `main` and can also be run manually from the Actions tab. The site is published at [https://robert-ky.github.io/Robert-Ky/](https://robert-ky.github.io/Robert-Ky/). The Consciousness Mirror frontend remains available at `/app.html`.
+
+If Pages has not been enabled for this repository yet, set its Pages source to **GitHub Actions** in **Settings → Pages**. The first deployment publishes the site once that setting is active.
 
 ## Stack
 
@@ -21,6 +27,8 @@ npm run dev
 
 Frontend: http://localhost:5173  
 Backend: http://localhost:4000
+
+The portfolio source is `frontend/index.html`; Vite serves it at `/` and the existing reflection app at `/app.html`.
 
 ## Environment
 
