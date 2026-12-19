@@ -4,9 +4,9 @@ This repository includes Robert K. Kyambi's portfolio website and the Consciousn
 
 ## Portfolio and hosting
 
-The portfolio is the GitHub Pages homepage. GitHub Actions builds and deploys `frontend/` on every push to `main` and can also be run manually from the Actions tab. The site is published at [https://robert-ky.github.io/Robert-Ky/](https://robert-ky.github.io/Robert-Ky/). The Consciousness Mirror frontend remains available at `/app.html`.
+The portfolio is designed to be the GitHub Pages homepage. GitHub Actions builds and deploys `frontend/` on every push to `main` and can also be run manually from the Actions tab. Once GitHub Pages is enabled for this repository, the site URL will be [https://robert-ky.github.io/Robert-Ky/](https://robert-ky.github.io/Robert-Ky/). The Consciousness Mirror frontend remains available at `/app.html`.
 
-If Pages has not been enabled for this repository yet, set its Pages source to **GitHub Actions** in **Settings → Pages**. The first deployment publishes the site once that setting is active.
+To activate hosting, set the Pages source to **GitHub Actions** in **Settings → Pages**. The session's GitHub integration cannot change that repository setting, so the first deployment will publish after it is enabled.
 
 ## Stack
 
